@@ -1,4 +1,11 @@
 ﻿
+.preloader-wrapper
+{
+	min-height: calc(100vh - 74px - 64px);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
 .lds-spinner,
 .lds-spinner div,
 .lds-spinner div:after
